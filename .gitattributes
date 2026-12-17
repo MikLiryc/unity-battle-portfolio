@@ -1,0 +1,20 @@
+# Unity가 LF로 저장하는 파일은 작업 폴더에서도 LF로 둔다. 다른 텍스트는 저장소에 LF로 저장
+* text=auto
+*.cs text diff=csharp
+
+*.unity text eol=lf
+*.prefab text eol=lf
+*.asset text eol=lf
+*.meta text eol=lf
+*.mat text eol=lf
+*.anim text eol=lf
+*.controller text eol=lf
+*.playable text eol=lf
+*.signal text eol=lf
+*.inputactions text eol=lf
+*.asmdef text eol=lf
+*.json text eol=lf
+
+*.dll binary
+*.gif binary
+*.png binary

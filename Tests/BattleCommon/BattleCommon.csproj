@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <!--
+        Unity 밖에서 공용 전투 로직을 빌드하기 위한 프로젝트
+        소스는 Assets 아래 파일을 그대로 링크한다 (복사본 없음)
+        Unity의 API 호환 수준(.NET Standard 2.1)과 C# 9에 맞춰, Unity에서 안 되는 문법은 여기서 먼저 막힌다
+    -->
+    <PropertyGroup>
+        <TargetFramework>netstandard2.1</TargetFramework>
+        <LangVersion>9.0</LangVersion>
+        <Nullable>disable</Nullable>
+        <ImplicitUsings>disable</ImplicitUsings>
+        <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+        <RootNamespace>BattleCommon</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Compile Include="..\..\Assets\BattleSample\Scripts\Logic\**\*.cs" LinkBase="Logic" />
+    </ItemGroup>
+
+</Project>

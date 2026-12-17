@@ -1,0 +1,49 @@
+# Unity가 만드는 폴더
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Unity가 프로젝트 루트에 만드는 IDE 파일 (Tests/ 아래 csproj는 직접 관리하므로 루트만 제외)
+/*.csproj
+/*.sln
+/*.slnx
+/*.unityproj
+/*.pidb
+/*.booproj
+/*.suo
+/*.user
+/*.userprefs
+.vs/
+.vscode/
+.idea/
+.consulo/
+
+# 빌드 결과
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+
+# dotnet 테스트 빌드 결과
+Tests/**/bin/
+Tests/**/obj/
+Tests/**/TestResults/
+
+# 전투 결과 로그 (BattleSceneController의 _isSaveBattleLog를 켜면 저장)
+/BattleResultLogs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Unity Visual Studio 패키지가 만드는 파일
+/.vsconfig
+
+# 전역 gitignore의 *.dll 규칙에서 제외 (Stateless 라이브러리)
+!Assets/Plugins/Stateless/Stateless.dll

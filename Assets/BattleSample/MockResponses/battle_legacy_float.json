@@ -1,0 +1,48 @@
+{
+  "RandomSeed": 20261220,
+  "AllyInfo": {
+    "UnitId": 1,
+    "Name": "Ally",
+    "CurrentMaxHealthPoint": 900,
+    "CurrentHealthPoint": 900,
+    "Attack": 170,
+    "HitRate": 9000,
+    "Evasion": 800,
+    "DamageReduction": 1000,
+    "CriticalRate": 2500,
+    "CriticalPower": 15000,
+    "StrongSkillRate": 5000,
+    "NormalSkill": { "SkillId": 101, "SkillPower": 10000, "ActionCount": 1 },
+    "StrongSkill": { "SkillId": 102, "SkillPower": 13000, "ActionCount": 2 }
+  },
+  "EnemyInfo": {
+    "UnitId": 2,
+    "Name": "Enemy",
+    "CurrentMaxHealthPoint": 1000,
+    "CurrentHealthPoint": 1000,
+    "Attack": 150,
+    "HitRate": 8500,
+    "Evasion": 1000,
+    "DamageReduction": 1000,
+    "CriticalRate": 2000,
+    "CriticalPower": 15000,
+    "StrongSkillRate": 4000,
+    "NormalSkill": { "SkillId": 201, "SkillPower": 11800, "ActionCount": 1 },
+    "StrongSkill": { "SkillId": 202, "SkillPower": 13000, "ActionCount": 2 }
+  },
+  "ServerEnemyInfo": {
+    "UnitId": 2,
+    "Name": "Enemy",
+    "CurrentMaxHealthPoint": 1000,
+    "CurrentHealthPoint": 1000,
+    "Attack": 150,
+    "HitRate": 8500,
+    "Evasion": 1000,
+    "DamageReduction": 1000,
+    "CriticalRate": 2000,
+    "CriticalPower": 15000,
+    "StrongSkillRate": 4000,
+    "NormalSkill": { "SkillId": 201, "SkillPower": 11799, "ActionCount": 1 },
+    "StrongSkill": { "SkillId": 202, "SkillPower": 13000, "ActionCount": 2 }
+  }
+}
